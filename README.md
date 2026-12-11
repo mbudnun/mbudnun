@@ -17,7 +17,16 @@
 
 ### Up close
 
-<a href="https://github.com/mbudnun/terms-of-service"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=mbudnun&i=0&r=terms-of-service&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=mbudnun&i=0&r=terms-of-service&mode=dark&v=2026-11-11" width="49%" alt="terms-of-service: " /></picture></a>
+<a href="https://github.com/mbudnun/Mbud-Music">
+  <picture>
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://www.gitskins.com/api/section/map-card?username=mbudnun&i=1&r=Mbud-Music&mode=light&v=2026-11-11" />
+    <img
+      src="https://www.gitskins.com/api/section/map-card?username=mbudnun&i=1&r=Mbud-Music&mode=dark&v=2026-11-11"
+      width="49%"
+      alt="Mbud Music - Desktop Music Player" />
+  </picture>
+</a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=mbudnun&mode=light&v=2026-11-11" />
